@@ -1,0 +1,27 @@
+# Test artifacts
+node_modules/
+screenshots/
+reports/
+*.log
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test results
+mochawesome-report/
+junit-report.xml
+
+# Chrome driver
+chromedriver
+chromedriver.exe

@@ -1,0 +1,23 @@
+{
+  "name": "socialhub-selenium-tests",
+  "version": "1.0.0",
+  "description": "Selenium automated tests for SocialHub application",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha *.test.js --timeout 30000 --exit",
+    "test:headless": "HEADLESS=true mocha *.test.js --timeout 30000 --exit",
+    "test:chrome": "mocha *.test.js --timeout 30000 --exit",
+    "test:single": "mocha --timeout 30000 --exit",
+    "verify": "node verify-setup.js"
+  },
+  "keywords": ["selenium", "testing", "automation", "nextjs"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.16.0",
+    "chromedriver": "^120.0.0",
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10",
+    "dotenv": "^16.3.1"
+  }
+}
